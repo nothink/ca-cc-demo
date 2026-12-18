@@ -4,7 +4,7 @@
   "private": true,
   "description": "Clean Architecture × Claude Code demo (Todo/User with role-based permission)",
   "type": "module",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=24"
   },
